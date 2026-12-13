@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "categories": [
+    "SFX",
+    "Music",
+    "Voice"
+  ],
+  "settings": {
+    "masterVolume": 0.85,
+    "live": false,
+    "routes": [
+      {
+        "key": "main",
+        "label": "Speakers",
+        "kind": "main",
+        "deviceId": "",
+        "gain": 1,
+        "enabled": true
+      },
+      {
+        "key": "cable",
+        "label": "Virtual cable",
+        "kind": "cable",
+        "deviceId": "",
+        "gain": 1,
+        "enabled": false
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "seed_horn",
+      "name": "Airhorn",
+      "file": "seed_horn.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#ff9f1c",
+      "icon": "📣",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "1",
+      "order": 0,
+      "createdAt": 1797116561629
+    },
+    {
+      "id": "seed_boom",
+      "name": "Boom",
+      "file": "seed_boom.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#ff4d6d",
+      "icon": "💥",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "2",
+      "order": 1,
+      "createdAt": 1797116561641
+    },
+    {
+      "id": "seed_zap",
+      "name": "Zap",
+      "file": "seed_zap.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#4cc9f0",
+      "icon": "⚡",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "3",
+      "order": 2,
+      "createdAt": 1797116561653
+    },
+    {
+      "id": "seed_chime",
+      "name": "Chime",
+      "file": "seed_chime.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#ffd60a",
+      "icon": "🔔",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "5",
+      "order": 3,
+      "createdAt": 1797116561742
+    },
+    {
+      "id": "seed_riser",
+      "name": "Riser",
+      "file": "seed_riser.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#7b61ff",
+      "icon": "🚀",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "4",
+      "order": 4,
+      "createdAt": 1797116561680
+    },
+    {
+      "id": "seed_blip",
+      "name": "Blip",
+      "file": "seed_blip.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#2ec4b6",
+      "icon": "🎯",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "6",
+      "order": 5,
+      "createdAt": 1797116561749
+    },
+    {
+      "id": "seed_laser",
+      "name": "Laser",
+      "file": "seed_laser.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#39ff88",
+      "icon": "🔫",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "7",
+      "order": 6,
+      "createdAt": 1797116561766
+    },
+    {
+      "id": "seed_pop",
+      "name": "Pop",
+      "file": "seed_pop.wav",
+      "mime": "audio/wav",
+      "category": "SFX",
+      "color": "#f72585",
+      "icon": "🫧",
+      "volume": 1,
+      "speed": 1,
+      "loop": false,
+      "hotkey": "8",
+      "order": 7,
+      "createdAt": 1797116561777
+    }
+  ]
+}

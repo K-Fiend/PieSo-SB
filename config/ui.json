@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "theme": {
+    "bg": "#07080c",
+    "bg2": "#0b0d13",
+    "panel": "#12151e",
+    "panel2": "#171b26",
+    "line": "rgba(255, 255, 255, 0.08)",
+    "line2": "rgba(255, 255, 255, 0.14)",
+    "text": "#eef1f8",
+    "muted": "#98a0b5",
+    "dim": "#6b7386",
+    "accent": "#ccff3f",
+    "accentInk": "#0a0c10",
+    "danger": "#ff4d6d",
+    "info": "#4cc9f0",
+    "violet": "#8b7bff",
+    "shadow": "0 24px 60px -24px rgba(0, 0, 0, 0.95)",
+    "radius": 17,
+    "padIconSize": 30,
+    "padNameSize": 11.5,
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Inter, Roboto, Helvetica, Arial, sans-serif"
+  },
+  "text": {
+    "title": "PieSo SB",
+    "deckSubtitle": "PC deck",
+    "remoteSubtitle": "iPhone remote",
+    "deckFooter": "Tap a pad to play · Long-press a pad to edit · Esc stops everything",
+    "remoteFooter": "Tap a pad to play · Long-press a pad to edit",
+    "version": "PieSo SB v2 · LAN remote + VB-Cable routing",
+    "searchPlaceholder": "Search pads…",
+    "emptyTitle": "No pads here yet",
+    "emptyText": "Add sounds from this PC — they appear instantly, even while you're playing.",
+    "emptySearchTitle": "No pads match",
+    "emptySearchText": "Try a different search or category."
+  },
+  "layout": {
+    "deck": {
+      "columns": 12,
+      "rowHeight": 54,
+      "gap": 10,
+      "maxWidth": 1500,
+      "padding": 16,
+      "widgets": {
+        "brand": {
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "status": {
+          "x": 3,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "volume": {
+          "x": 5,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "goLive": {
+          "x": 8,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "remote": {
+          "x": 9,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "routing": {
+          "x": 10,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "add": {
+          "x": 11,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "stopAll": {
+          "x": 0,
+          "y": 1,
+          "w": 2,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "customize": {
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "banner": {
+          "x": 3,
+          "y": 1,
+          "w": 9,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "tabs": {
+          "x": 0,
+          "y": 2,
+          "w": 8,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "search": {
+          "x": 8,
+          "y": 2,
+          "w": 3,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "edit": {
+          "x": 11,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "board": {
+          "x": 0,
+          "y": 3,
+          "w": 12,
+          "h": 3,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "footer": {
+          "x": 0,
+          "y": 4,
+          "w": 12,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        }
+      }
+    },
+    "remote": {
+      "columns": 6,
+      "rowHeight": 52,
+      "gap": 10,
+      "maxWidth": 900,
+      "padding": 12,
+      "widgets": {
+        "brand": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "status": {
+          "x": 4,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "volume": {
+          "x": 0,
+          "y": 1,
+          "w": 6,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "banner": {
+          "x": 0,
+          "y": 2,
+          "w": 6,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "tabs": {
+          "x": 0,
+          "y": 3,
+          "w": 4,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "edit": {
+          "x": 4,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "customize": {
+          "x": 5,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "search": {
+          "x": 0,
+          "y": 4,
+          "w": 6,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "board": {
+          "x": 0,
+          "y": 5,
+          "w": 6,
+          "h": 4,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "stopAll": {
+          "x": 0,
+          "y": 6,
+          "w": 6,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "footer": {
+          "x": 0,
+          "y": 7,
+          "w": 6,
+          "h": 1,
+          "hide": false,
+          "label": "",
+          "icon": ""
+        },
+        "goLive": {
+          "x": 0,
+          "y": 8,
+          "w": 1,
+          "h": 1,
+          "hide": true,
+          "label": "",
+          "icon": ""
+        },
+        "remote": {
+          "x": 1,
+          "y": 8,
+          "w": 1,
+          "h": 1,
+          "hide": true,
+          "label": "",
+          "icon": ""
+        },
+        "routing": {
+          "x": 2,
+          "y": 8,
+          "w": 1,
+          "h": 1,
+          "hide": true,
+          "label": "",
+          "icon": ""
+        },
+        "add": {
+          "x": 3,
+          "y": 8,
+          "w": 1,
+          "h": 1,
+          "hide": true,
+          "label": "",
+          "icon": ""
+        }
+      }
+    }
+  },
+  "board": {
+    "columns": "auto",
+    "minWidth": 120,
+    "gap": 12,
+    "showIcons": true,
+    "showNames": true,
+    "showHotkeys": true,
+    "showLoopBadge": true
+  },
+  "behavior": {
+    "longPressMs": 520,
+    "confirmDelete": true,
+    "autoEnableAudio": true
+  },
+  "extraCss": ""
+}
