@@ -1,0 +1,31 @@
+{
+  "name": "pieso-sb",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PieSo SB — portable LAN soundboard with an iPhone remote, VB-Cable routing, a JSON-driven UI and an installer.",
+  "license": "MIT",
+  "author": "PieSo SB contributors",
+  "homepage": "https://github.com/K-Fiend/PieSo-SB#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/K-Fiend/PieSo-SB.git"
+  },
+  "bugs": {
+    "url": "https://github.com/K-Fiend/PieSo-SB/issues"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "icons": "powershell -ExecutionPolicy Bypass -File ./tools/make-icons.ps1",
+    "build": "powershell -ExecutionPolicy Bypass -File ./build-exe.ps1",
+    "build:zip": "powershell -ExecutionPolicy Bypass -File ./build-exe.ps1 -Zip",
+    "build:installer": "powershell -ExecutionPolicy Bypass -File ./build-installer.ps1",
+    "dist": "powershell -ExecutionPolicy Bypass -File ./build-release.ps1"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "devDependencies": {
+    "rcedit": "^5.0.2"
+  }
+}
